@@ -1,4 +1,4 @@
-// Mayday Robotics site scripts.
+// MaxTac Robotics site scripts.
 // The menu and footer live here: edit MENU / FOOTER once and every page changes.
 const MENU = [
   ['About Us', '/about-us/', [['Letter from Founder', '/about-us/letter-from-founder/'], ['Achievments', '/about-us/achievments/']]],
@@ -23,7 +23,7 @@ const here = path === '/' ? '/about-us/' : path;
 const current = u => (u === '/about-us/' ? here === u : here.startsWith(u));
 const nav = document.createElement('header');
 nav.className = 'nav';
-nav.innerHTML = `<a class="nav__logo" href="/"><img src="/assets/img/6c42a94cf3.png" alt="Mayday Robotics home"></a>
+nav.innerHTML = `<a class="nav__logo" href="/"><img src="/assets/img/6c42a94cf3.png" alt="MaxTac Robotics home"></a>
 <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
 <ul class="menu">${MENU.map(([t, u, sub]) => `<li><a class="link${current(u) ? ' current' : ''}" href="${u}">${t}</a>${sub ? `<ul class="sub">${sub.map(([st, su]) => `<li><a href="${su}">${st}</a></li>`).join('')}</ul>` : ''}</li>`).join('')}</ul>`;
 document.body.prepend(nav);
@@ -37,9 +37,9 @@ $$('.menu a', nav).forEach(a => a.addEventListener('click', () => { nav.classLis
 const footer = document.createElement('footer');
 footer.className = 'footer';
 footer.innerHTML = `<div class="container"><div class="footer__grid">
-<div><img src="/assets/img/6c42a94cf3.png" alt="Mayday Robotics"><address>Elite Preparatory Academy<br>452 Lakeside BLVD,<br>Hopatcong, NJ 07843, United States<br><a href="mailto:robotics@eliteprepacademy.org" style="display:inline;padding:0">robotics@eliteprepacademy.org</a></address></div>
+<div><img src="/assets/img/6c42a94cf3.png" alt="MaxTac Robotics"><address>Elite Preparatory Academy<br>452 Lakeside BLVD,<br>Hopatcong, NJ 07843, United States<br><a href="mailto:robotics@eliteprepacademy.org" style="display:inline;padding:0">robotics@eliteprepacademy.org</a></address></div>
 ${FOOTER.map(([h, ls]) => `<div><h4>${h.toUpperCase()}</h4>${ls.map(([t, u]) => `<a href="${u}">${t}</a>`).join('')}</div>`).join('')}
-</div><div class="footer__base"><span>© ${new Date().getFullYear()} Mayday VEX Robotics · Team 50168A</span><span>Elite Preparatory Academy · Hopatcong, NJ</span></div></div>`;
+</div><div class="footer__base"><span>© ${new Date().getFullYear()} MaxTac VEX Robotics · Team 50168A</span><span>Elite Preparatory Academy · Hopatcong, NJ</span></div></div>`;
 document.body.append(footer);
 const toTop = Object.assign(document.createElement('button'), { className: 'to-top', innerHTML: '↑', title: 'Back to top' });
 toTop.setAttribute('aria-label', 'Back to top');
