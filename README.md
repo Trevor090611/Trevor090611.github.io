@@ -1,4 +1,4 @@
-# MaxTac Robotics website (www.vexforelite.com)
+# MaxTac Robotics website (vexforelite.com)
 
 Plain HTML, hosted free on GitHub Pages. No build step.
 
