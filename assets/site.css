@@ -161,10 +161,10 @@ p { margin: 0 0 1.1em; }
 
 /* People */
 .people { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
-/* Every member gets the same frame. The whole photo is shown (never cropped); any spare space is plain dark. */
+/* Every member gets the same frame. Photos fill the frame; click one to see the whole picture. */
 .person__photo { aspect-ratio: 3/2; overflow: hidden; position: relative; background: #0b1a36; cursor: zoom-in; }
 .person__photo:has(.avatar) { cursor: default; }
-.person__photo img { position: relative; width: 100%; height: 100%; object-fit: contain; object-position: center; transition: transform 1s var(--ease); }
+.person__photo img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform 1s var(--ease); }
 .person:hover .person__photo img { transform: scale(1.03); }
 .avatar { width: 100%; height: 100%; display: grid; place-items: center; font: 700 64px/1 var(--display); letter-spacing: .04em; color: rgba(255,255,255,.92); background: radial-gradient(circle at 30% 20%, hsl(var(--h) 80% 55% / .75), transparent 60%), radial-gradient(circle at 80% 90%, hsl(calc(var(--h) + 60) 80% 50% / .6), transparent 55%), #0b1a36; }
 .person__body { padding: 20px 22px 24px; }
