@@ -77,7 +77,8 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.target.matches('[data-count]')) countUp(e.target);
   io.unobserve(e.target);
 }), { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
-$$('[data-reveal], .bar').forEach(el => io.observe(el));
+$$('[data-reveal], .bar, .timeline').forEach(el => io.observe(el));
+$$('.timeline').forEach(t => t.style.setProperty('--n', t.children.length));
 // Gallery pictures appear one after another within each row.
 $$('.gallery figure').forEach((f, i) => { f.dataset.reveal = ''; f.style.setProperty('--i', i % 3); io.observe(f); });
 
