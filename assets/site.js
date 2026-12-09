@@ -66,7 +66,7 @@ onScroll();
 function countUp(el) {
   const to = +el.dataset.to, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
   if (calm) { el.textContent = pre + to + suf; return; }
-  const t0 = performance.now(), dur = 1600;
+  const t0 = performance.now(), dur = 4000;
   const step = t => { const k = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - k, 4); el.textContent = pre + Math.round(to * e) + suf; if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
 }
