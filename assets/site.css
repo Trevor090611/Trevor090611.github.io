@@ -328,3 +328,9 @@ p { margin: 0 0 1.1em; }
 .facts li b { color: var(--ink); font-weight: 600; }
 .facts a { color: var(--teal); text-decoration: none; }
 .facts a:hover { text-decoration: underline; }
+
+/* Page-load fade-in: the whole page eases in once on load; all other animations are unchanged. */
+@keyframes introFade { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: no-preference) {
+  body { animation: introFade 1.1s var(--ease) backwards; }
+}
