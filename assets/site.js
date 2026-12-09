@@ -137,7 +137,7 @@ if (events.length) {
 }
 
 /* Gallery lightbox with arrows, keys and swipe ----------------------- */
-const figs = $$('.gallery img');
+const figs = $$('.gallery img, .person__photo img');
 if (figs.length) {
   let idx = 0, box;
   const show = n => { idx = (n + figs.length) % figs.length; $('img', box).src = figs[idx].src; $('.count', box).textContent = `${idx + 1} / ${figs.length}`; };
