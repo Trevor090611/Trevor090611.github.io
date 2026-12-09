@@ -74,16 +74,16 @@ p { margin: 0 0 1.1em; }
 @keyframes kenburns { from { transform: scale(1.12); } to { transform: scale(1); } }
 .hero__shade { position: absolute; inset: 0; z-index: -2; background: radial-gradient(ellipse at 50% 45%, rgba(5,11,24,.38), rgba(5,11,24,.82) 78%), linear-gradient(180deg, rgba(5,11,24,.45), var(--bg) 100%); }
 .hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
-.hero__logo { width: clamp(150px, 20vw, 250px); margin: 0 auto 6px; filter: drop-shadow(0 0 40px rgba(53,211,225,.45)); animation: float 15.6s ease-in-out infinite, heroIn 2.34s 6.3s ease backwards; }
+.hero__logo { width: clamp(150px, 20vw, 250px); margin: 0 auto 6px; filter: drop-shadow(0 0 40px rgba(53,211,225,.45)); animation: float 15.6s ease-in-out infinite, heroIn 2.34s 4.55s ease backwards; }
 @keyframes float { 50% { transform: translateY(-12px); } }
 .hero__title { font-size: clamp(60px, 14vw, 190px); font-weight: 700; letter-spacing: .06em; line-height: .95; margin: 0 0 22px; text-transform: uppercase; }
-.hero__title span { display: inline-block; opacity: 0; transform: translateY(60%) rotateX(-70deg); animation: letter 2.34s var(--ease) forwards; animation-delay: calc(2.95s + var(--i) * .21s); background: linear-gradient(180deg, #fff 30%, var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero__title span { display: inline-block; opacity: 0; transform: translateY(60%) rotateX(-70deg); animation: letter 2.34s var(--ease) forwards; animation-delay: calc(1.2s + var(--i) * .21s); background: linear-gradient(180deg, #fff 30%, var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 @keyframes letter { to { opacity: 1; transform: none; } }
-.hero__tag { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 34px; opacity: 0; animation: rise 2.34s 6.3s var(--ease) forwards; }
+.hero__tag { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 34px; opacity: 0; animation: rise 2.34s 4.55s var(--ease) forwards; }
 .chip { display: inline-block; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.05); font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #cfe0f3; }
 .chip--gold { color: var(--gold); border-color: rgba(242,197,92,.4); background: rgba(242,197,92,.08); }
 .chip--teal { color: var(--teal); border-color: rgba(53,211,225,.4); background: rgba(53,211,225,.08); }
-.hero__cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; opacity: 0; animation: rise 2.34s 6.9s var(--ease) forwards; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; opacity: 0; animation: rise 2.34s 5.15s var(--ease) forwards; }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 .scroll-cue { position: absolute; bottom: 28px; left: 50%; width: 26px; height: 42px; margin-left: -13px; border: 2px solid rgba(255,255,255,.4); border-radius: 14px; }
 .scroll-cue::after { content: ""; position: absolute; top: 7px; left: 50%; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: var(--teal); animation: wheel 4.68s infinite; }
@@ -332,10 +332,10 @@ p { margin: 0 0 1.1em; }
 /* Page-load fade-in: the whole page eases in once on load; all other animations are unchanged. */
 @keyframes introFade { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: no-preference) {
-  body { animation: introFade 2.86s var(--ease) backwards; }
+  body { animation: introFade 1s var(--ease) backwards; }
 }
 
 /* Home cover sequence: page fade -> MAXTAC letters -> logo, nav, tags, buttons, scroll cue */
 @keyframes heroIn { from { opacity: 0; } }
-body:has(.hero__title) .nav { animation: heroIn 2.34s 6.3s ease backwards; }
-.hero .scroll-cue { animation: heroIn 2.34s 6.9s ease backwards; }
+body:has(.hero__title) .nav { animation: heroIn 2.34s 4.55s ease backwards; }
+.hero .scroll-cue { animation: heroIn 2.34s 5.15s ease backwards; }
