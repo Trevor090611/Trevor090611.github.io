@@ -8,7 +8,7 @@ const MENU = [
   ['Contact', '/contact/'],
 ];
 const FOOTER = [
-  ['About Us', [['Background & History', '/about-us/'], ['Letter from the Founder', '/about-us/letter-from-founder/'], ['Achievments', '/about-us/achievments/'], ['Events Schedule', '/events-schedule/']]],
+  ['About Us', [['Letter from the Founder', '/about-us/letter-from-founder/'], ['Achievments', '/about-us/achievments/'], ['Events Schedule', '/events-schedule/']]],
   ['Meet the Team', [['Leaders', '/meet-the-team/leaders/'], ['Our Supervisor', '/meet-the-team/our-supervisor/'], ['25 - 26 Roster', '/meet-the-team/25-26-roster/'], ['26 - 27 Roster', '/meet-the-team/26-27-roster/']]],
   ['Resources', [['Gallery', '/gallery/'], ['Contact Us', '/contact/']]],
 ];
